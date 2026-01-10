@@ -1,5 +1,5 @@
 import Phaser from "phaser";
-import MainGame from "./scenes/MainGame";
+import Game from "./scenes/Game";
 
 const config: Phaser.Types.Core.GameConfig = {
     type: Phaser.AUTO,
@@ -19,7 +19,9 @@ const config: Phaser.Types.Core.GameConfig = {
             debug: false,
         },
     },
-    scene: [MainGame]
+    scene: [Game]
 };
 
-const game = new Phaser.Game(config);
+document.addEventListener('DOMContentLoaded', () => {
+    new Phaser.Game(config);
+});
