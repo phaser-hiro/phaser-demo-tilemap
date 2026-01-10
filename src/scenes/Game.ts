@@ -4,7 +4,7 @@ interface CustomProp {
     value: string;
 }
 
-export default class MainGame extends Phaser.Scene {
+export default class Game extends Phaser.Scene {
     //プロパティ
     private pickedkeyCount: number;
     private isJumping: boolean;
@@ -20,7 +20,7 @@ export default class MainGame extends Phaser.Scene {
     private gemGroup: Phaser.Physics.Arcade.Group;
 
     constructor() {
-        super({ key: 'MainGame' });
+        super({ key: 'Game' });
     }
 
     init() {
